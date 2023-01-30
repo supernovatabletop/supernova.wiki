@@ -2,7 +2,7 @@ This wiki explains how to use the [supernova site](https://supernovatabletop.git
 
 # Branching Model
 
-The repo has 3 branches, there intended uses are:
+The repo has 3 branches, their intended uses are:
 
 * [main](https://github.com/supernovatabletop/supernova/tree/main) - for developing functionality
 * [data](https://github.com/supernovatabletop/supernova/tree/data) - for adding data, like players, rankings and pairings in organized commits
@@ -27,7 +27,7 @@ It should be easy enough to follow the existing examples, but I will explain how
 2. Add player army list files to assets/armylists
 3. Add player images to assets/images
 4. Add new markdown file to _players and edit it accordingly. Follow the existing file, to get it working. Especially the front matter, identifiable by the "---" is important for jekyll parsing.
-(5. Optionally repeat steps 2 - 4)
+5. (Optionally repeat steps 2 - 4)
 6. Make a commit  
    `git add .`  
    `git commit -m "Commit message`  
