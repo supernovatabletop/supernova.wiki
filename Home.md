@@ -90,7 +90,7 @@ It should be easy enough to follow the existing examples, but I will explain how
 2. (Optionally add player army list files to assets/armylists - mind the naming convention!)
 3. (Optionally add player images to assets/images - mind the naming convention!)
 4. (Optionally add player avatar to assets/images/avatars - mind the naming convention!)
-5. Add new markdown file to _players and edit it accordingly. Follow the section [Player pages]().
+5. Add new markdown file to _players and edit it accordingly. Follow the section [Player pages](https://github.com/supernovatabletop/supernova/wiki#player-pages).
 6. (Optionally repeat steps 2 - 4)
 7. Make a commit  
    `git add .`  
