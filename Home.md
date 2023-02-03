@@ -75,7 +75,8 @@ layout: player - do not change
 name: Felix "Keksbrösel" - display name of the player
 army: Raven Guard - army name
 discord: Keksbrösel#9589 - discord handle
-filename: keksbroesel - this is the name that has to correspond to the filenames in assets for instance 500_keksbroesel.txt
+filename: keksbroesel - this is the name that has to correspond to the filenames
+in assets for instance 500_keksbroesel.txt
 phases: [1, 2] - A list of phases this players takes part in. has to match phases in _data/phases.yml.
 ---
 Description here.
