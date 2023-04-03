@@ -147,7 +147,7 @@ To illustrate how to add data to the website I will provide a checklist for a co
 ```
 phases: [1,2,4] <- phase 4 is the new phase in this example
 ```
-6. If there are any new players: Add new markdown file to _players and edit it accordingly. Follow the section [Player pages](https://github.com/supernovatabletop/supernova/wiki#player-pages).
+6. If there are any new players: Add new markdown file to _players and edit it accordingly. Follow the section [Player Pages](https://github.com/supernovatabletop/supernova/wiki#player-pages).
 7. Add a csv file to _data/pairings representing this phases paring data. Follow the section [Pairing Data](https://github.com/supernovatabletop/supernova/wiki#pairing-data).
 8. Update phases.yml in _data/ by adding the new phase:
 ```
