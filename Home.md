@@ -17,6 +17,7 @@ The only points of the file structure that should be needed to touch in order to
 |   ├── pairings - pairing data in .csv format. Pairing and ranking pages use this for automatic generation.
 |   ├── phases.yml - phases are defined in this file. Phase data is used throughout the website.
 |   ...
+├── _pages - all pages are found here. Text on these pages, like locations.md can be directly edited here.
 ├── _pairings - all pairings go here. One markdown file per pairing.  
 ├── _players - all players go here. One markdown file per player.  
 ├── _rankings - all rankings go here. One markdown file per ranking.  
@@ -63,10 +64,10 @@ Pairing data consists of csv tables, each representing a single round of the lea
 
 ### Structure
 
-| player_a | player_b    | present_a | present_b | painted_a | painted_b | winner   |
-|----------|-------------|-----------|-----------|-----------|-----------|----------|
-| army     | justcoco666 | true      | true      | true      | false     | army     |
-| stardewd | bennz       | true      | true      | false     | true      | stardewd |
+| player_a | player_b    | present_a | present_b | painted_a | painted_b | score    | winner   |
+|----------|-------------|-----------|-----------|-----------|-----------|----------|----------|
+| army     | justcoco666 | true      | true      | true      | false     | 40:50    | army     |
+| stardewd | bennz       | true      | true      | false     | true      | 0:10     | stardewd |
 
 Each csv file must contain a header row at the top which has to contain all of the fields that are shown here. These are:
 
@@ -76,6 +77,7 @@ Each csv file must contain a header row at the top which has to contain all of t
 * **present_b**: has to be 'true', 'false' or 'empty' (empty = 'false'). This field indicates if player b showed up for the match.
 * **painted_a**: has to be 'true', 'false' or 'empty' (empty = 'false'). This field indicates if player a painted his/her army.
 * **painted_b**: has to be 'true', 'false' or 'empty' (empty = 'false'). This field indicates if player b painted his/her army.
+* **score**: the game score. This field will be displayed on the coresponding pairing page. Its informational only.
 * **winner**: has to be either player_a or player_b. Writing a different player here will result in errors.
 
 The fields 'player_a' and 'player_b' are mandatory and have to be filled for every line(pairing). All other fields are optional and can be filled in as the data becomes available. The scoring on the correspondent ranking page will update automatically to reflect these values.
