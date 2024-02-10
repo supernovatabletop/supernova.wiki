@@ -90,9 +90,11 @@ Player pages rely heavily on automatic page generation, so only basic data has t
 ```
 ---
 layout: player           <- do not change
-name: Felix "Keksbrösel" <- display name of the player
-army: Raven Guard        <- army name
-discord: Keksbrösel#9589 <- discord handle
+name: Gabriel            <- real name of player (optional)
+displayname: Ma5ter19    <- displayname/nickname of player will be displayed in pairings, rankings, player pages etc.
+army: Raven Guard        <- army name (optional)
+team: Placeholder        <- team name (optional)
+discord: Keksbrösel#9589 <- discord handle (optional)
 filename: keksbroesel    <- this is the name that has to correspond to the filenames in assets for instance 500_keksbroesel.txt
 phases: [1, 2]           <- A list of phases this players takes part in. has to match phases in _data/phases.yml.
 ---
